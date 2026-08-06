@@ -1,12 +1,145 @@
-.nav-item{
-    font-size: 18px !important;
-    font-weight: 400 ;
+body {
+  background-color: #FFFAFA;
+  overflow-x: hidden;
 }
-.btn1{
-    background-color: #9BCCA3;
-    color: #fff;
-    border-radius: 30px;
-    padding: 10px 30px;
-    font-size: 18px;
-    font-weight: 500;
+
+.navbar {
+  background-color: #FFFAFA !important;
+}
+
+.nav-item {
+  font-size: 1.125rem !important;
+  font-weight: 400;
+}
+
+.btn1 {
+  background-color: #9BCCA3;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 30px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  border: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.btn1:hover {
+  background-color: #85b88d;
+  color: #fff;
+}
+
+.hero-heading {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: #CC4156;
+}
+
+.hero-subtext {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: #000;
+}
+
+.hero-img {
+  max-width: 100%;
+  height: auto;
+}
+
+.heading {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #000000;
+}
+
+.best-span {
+  color: #CC4156;
+}
+
+.best-sellers {
+  background-color: #FFE5E9;
+  overflow: hidden;
+  padding-top: 5vw;
+}
+
+.cloud-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  display: block;
+  z-index: 1;
+}
+
+.best-sellers .content-wrapper {
+  position: relative;
+  z-index: 2;
+  margin-top: 8vw;
+}
+
+.card {
+  background: transparent;
+  border: none;
+  padding: 10px;
+}
+
+.card-img-top {
+  border-radius: 20px;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+.card-title {
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: bold;
+  margin-top: 15px;
+  color: #CC4156;
+  width: 100%;
+}
+
+.special-offer {
+  background-color: #FFE5E9;
+}
+
+.p1 {
+  width: 100%;
+  max-width: 535px;
+  margin-top: 10px;
+}
+
+.testimonials {
+  background-color: #FFE5E9;
+}
+
+.custom-carousel-icon {
+  background-color: #CC4156;
+  border-radius: 50%;
+  padding: 15px;
+  background-size: 50% 50%;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.carousel-control-prev:hover .custom-carousel-icon,
+.carousel-control-next:hover .custom-carousel-icon {
+  background-color: #a83244;
+  transform: scale(1.1);
+}
+
+.carousel-control-prev {
+  left: 0;
+}
+
+.carousel-control-next {
+  right: 0;
+}
+
+@media (min-width: 768px) {
+  .carousel-control-prev {
+    left: -20px;
+  }
+  .carousel-control-next {
+    right: -20px;
+  }
 }
